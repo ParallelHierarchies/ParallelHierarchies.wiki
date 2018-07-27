@@ -21,7 +21,7 @@ Below you can see a screenshot from the visualization after selecting the Yeast 
 * g) reset the visualization to default values
 * h) Column chart
 * i) a dimension
-* j) a ribbon between two neighboring dimensions1. 
+* j) a ribbon between two neighboring dimensions 
 
 ## Adding/Removing Dimensions
 You can now investigate the dataset. The first thing you might want to do is adding a new dimension to the visualization. To do so, click on the dropdown menu on the top of the screen that says "add dimension..." and select "Molecular Function". An instance of the "Locus" dimension will now appear on the right side of the visualziation.
