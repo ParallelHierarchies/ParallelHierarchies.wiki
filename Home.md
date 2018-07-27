@@ -1,7 +1,9 @@
 Welcome to the Wiki of ParallelHierarchies. Here are some links that might interest you.
 
-[Getting Started]()
+[Quick Introduction Video](https://vimeo.com/279480161)
 
-[Basic Tutorial]()
+[Basic Tutorial](https://github.com/ParallelHierarchies/ParallelHierarchies/wiki/Basic-Tutorial)
 
-[Import your own Data]()
+[Full Features Video](https://vimeo.com/281947411)
+
+[Import your own Data](https://github.com/ParallelHierarchies/ParallelHierarchies/wiki/Use-your-own-data)
